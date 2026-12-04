@@ -1,6 +1,3 @@
-// FILE 8: YMG.java
-// MAIN CLASS (program utama, jalankan file ini)
-
 import java.util.Scanner;
 
 public class YMG {
